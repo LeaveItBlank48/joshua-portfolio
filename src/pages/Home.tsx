@@ -54,7 +54,7 @@ function Home() {
 
         <p className="max-w-2xl text-lg leading-relaxed text-[#BDCFDD]">
           I'm a recent Computer Science graduate from the
-          University of Colorado Denver (December 2026).
+          University of Colorado Denver.
           I enjoy building practical software, working with
           databases, and solving problems through code.
         </p>
