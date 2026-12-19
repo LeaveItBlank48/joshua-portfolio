@@ -53,8 +53,8 @@ function Home() {
         </h2>
 
         <p className="max-w-2xl text-lg leading-relaxed text-[#BDCFDD]">
-          I'm a Computer Science student at the University of
-          Colorado Denver, graduating in December 2026.
+          I'm a recent Computer Science graduate from the
+          University of Colorado Denver (December 2026).
           I enjoy building practical software, working with
           databases, and solving problems through code.
         </p>
@@ -88,9 +88,9 @@ function Home() {
 
           <div className="space-y-5 text-lg leading-relaxed text-[#BDCFDD]">
             <p>
-              Hello! I'm Joshua, a Computer Science student at
-              the University of Colorado Denver pursuing a
-              Bachelor of Arts degree.
+              Hello! I'm Joshua, a recent graduate of the
+              University of Colorado Denver with a Bachelor
+              of Arts in Computer Science.
             </p>
 
             <p>
@@ -126,7 +126,7 @@ function Home() {
             </p>
 
             <p className="text-sm text-[#46D9C0]">
-              Expected Graduation: December 2026
+              Graduated: December 2026
             </p>
           </div>
         </div>

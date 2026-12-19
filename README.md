@@ -1,6 +1,6 @@
 # Joshua Vu — Software Engineering Portfolio
 
-My personal portfolio website, showcasing my education, technical skills, and software projects. I'm a Computer Science student at the University of Colorado Denver, graduating in December 2026.
+My personal portfolio website, showcasing my education, technical skills, and software projects. I'm a recent Computer Science graduate from the University of Colorado Denver (B.A., December 2026).
 
 **Live site:** [joshua-vu.netlify.app](https://joshua-vu.netlify.app)
 
