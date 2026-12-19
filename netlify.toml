@@ -1,0 +1,11 @@
+# Netlify reads this file when it builds the site.
+
+[build]
+  # The command that creates the production site
+  command = "npm run build"
+  # The folder that command creates, which Netlify publishes
+  publish = "dist"
+
+[build.environment]
+  # Node.js version to build with (Vite needs 20.19+ or 22.12+)
+  NODE_VERSION = "22"
