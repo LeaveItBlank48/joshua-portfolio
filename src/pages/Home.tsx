@@ -1,5 +1,6 @@
 import { Link } from "react-router"
 import { projects } from "../data/projects"
+import { links } from "../data/links"
 import ProjectCard from "../components/ProjectCard"
 
 const programmingLanguages = [
@@ -248,6 +249,15 @@ function Home() {
           I'm interested in software engineering opportunities,
           collaborating with developers, and building new projects.
         </p>
+
+        <a
+          href={links.github}
+          target="_blank"
+          rel="noreferrer"
+          className="mt-10 inline-block rounded-md bg-[#46D9C0] px-6 py-3 font-semibold text-[#0B1728] transition hover:bg-[#78EBD8]"
+        >
+          View My GitHub →
+        </a>
 
       </section>
 
