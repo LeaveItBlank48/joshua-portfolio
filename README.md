@@ -10,7 +10,7 @@ My personal portfolio website, showcasing my education, technical skills, and so
 |---|---|---|
 | **Lynxloop** | Campus marketplace web app with listings, buyer/seller messaging, favorites, saved searches, and trade requests | PHP, MySQL, JavaScript, Docker, Apache |
 | **ElsTracker** | Game character planner for managing character information and gear loadouts | React, TypeScript, Node.js, Express, SQLite, Prisma, JWT, Tailwind CSS, Python |
-| **Pinspire** | Pinterest-style Android app for uploading images, creating boards, and saving posts | Java, Android Studio, SQLite |
+| **Pinspire** | Color-first, Pinterest-style Android app with Color DNA palettes, Moodboard Studio, camera and sound "lenses", and shared group boards | Java, Android Studio, Firebase Auth, Cloud Firestore, CameraX, Glide |
 
 ## Built With
 

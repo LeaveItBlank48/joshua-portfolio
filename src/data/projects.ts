@@ -53,13 +53,21 @@ export const projects: Project[] = [
   {
     name: "Pinspire",
     description:
-      "A Pinterest-style Android application where users upload images, create boards, and save posts.",
+      "A color-first, Pinterest-style Android app for discovering, saving, and organizing visual ideas. Every image gets a Color DNA palette, and any board can become a shareable moodboard collage.",
     highlights: [
-      "Developed the app in Java using Android Studio.",
-      "Used SQLite to store user accounts, images, boards, and saved posts.",
-      "Created screens for browsing and organizing saved images.",
+      "Built color features on Android's Palette API, including Color Lens, which reads a live palette from the camera with CameraX.",
+      "Created Sound Lens, which analyzes audio on the device (tempo, loudness, and key) to suggest a matching mood and color palette.",
+      "Integrated Firebase Auth (email and Google sign-in) and Cloud Firestore for cloud sync, shared group boards, and a daily voting game.",
     ],
-    technologies: ["Java", "Android Studio", "SQLite"],
+    technologies: [
+      "Java",
+      "Android Studio",
+      "Firebase Auth",
+      "Cloud Firestore",
+      "CameraX",
+      "Glide",
+    ],
+    githubUrl: "https://github.com/LeaveItBlank48/Pinspire",
     screenshots: [
       {
         src: "/pinspire/discover.jpg",
