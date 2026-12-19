@@ -1,75 +1,54 @@
-# React + TypeScript + Vite
+# Joshua Vu — Software Engineering Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+My personal portfolio website, showcasing my education, technical skills, and software projects. I'm a Computer Science student at the University of Colorado Denver, graduating in December 2026.
 
-Currently, two official plugins are available:
+**Live site:** coming soon
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Featured Projects
 
-## React Compiler
+| Project | Description | Tech |
+|---|---|---|
+| **Lynxloop** | Campus marketplace web app with listings, buyer/seller messaging, favorites, saved searches, and trade requests | PHP, MySQL, JavaScript, Docker, Apache |
+| **ElsTracker** | Game character planner for managing character information and gear loadouts | React, TypeScript, Node.js, Express, SQLite, Prisma, JWT, Tailwind CSS, Python |
+| **Pinspire** | Pinterest-style Android app for uploading images, creating boards, and saving posts | Java, Android Studio, SQLite |
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Built With
 
-## Expanding the ESLint configuration
+- **React 19** with **TypeScript** for reusable, type-checked UI components
+- **Vite** for the development server and production builds
+- **Tailwind CSS 4** for styling
+- **React Router** for the separate home and projects pages
+- **ESLint** for code quality
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## Running Locally
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+Requires [Node.js](https://nodejs.org/) (version 20.19+ or 22.12+).
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
+```bash
+git clone https://github.com/LeaveItBlank48/joshua-portfolio.git
+cd joshua-portfolio
+npm install
+npm run dev
 ```
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+Then open http://localhost:5173 in your browser.
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+| Command | What it does |
+|---|---|
+| `npm run dev` | Start the local development server |
+| `npm run build` | Type-check and build the production site into `dist/` |
+| `npm run preview` | Preview the production build locally |
+| `npm run lint` | Check the code with ESLint |
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+## Project Structure
 
+```text
+src/
+├── components/   Reusable pieces: Navbar, Footer, ProjectCard
+├── data/         Project content (projects.ts)
+├── pages/        Home and Projects pages
+├── App.tsx       Shared layout and page routes
+└── main.tsx      App entry point
 ```
+
+Project details live in `src/data/projects.ts`, so adding or editing a project doesn't require touching any layout code.
